@@ -1,0 +1,8 @@
+{
+  "name": "Remix Diamond Super Rewards",
+  "description": "Demo rewards and skill gaming prototype with Hindi \u0026 English support, offers, daily check-in, time wall, wallet, redeem center, referral, and admin panel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
